@@ -1,3 +1,8 @@
 <Solution>
-  <Project Path="MauiAppHotell/MauiAppHotell.csproj" />
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="MauiAppHotell/MauiAppHotell.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
